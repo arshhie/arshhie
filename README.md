@@ -62,9 +62,9 @@ I enjoy transforming raw data into meaningful insights using dashboards, reports
 ---
 
 ## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=arshhie&show_icons=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs_/?username=Arshhie&layout=compact)
 
 
 
